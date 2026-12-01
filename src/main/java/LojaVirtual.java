@@ -7,8 +7,8 @@ public class LojaVirtual {
         this.catalogo = new ArrayList<>();
     }
 
-    public void cadastrarProduto(String nome, String descricao, double preco, TipoProduto tipo) {
-        catalogo.add(new Produto(nome, descricao, preco, tipo));
+    public void cadastrarProduto(String nome, String descricao, double preco) {
+        catalogo.add(new Produto(nome, descricao, preco));
     }
 
     public boolean removerProduto(int indice) {
