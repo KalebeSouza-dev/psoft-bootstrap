@@ -26,9 +26,17 @@ public class Produto {
         notificaDisponivel();
     }
 
+    public void setIndisponivel() {
+        disponivel = false;
+    }
+
     public void setPromocao(String codigo) {
         this.codigoPromocional = codigo;
         notificaPromocional();
+    }
+
+    public void cancelarPromocao() {
+        this.codigoPromocional = null;
     }
 
     public void adicionarDisponivel(ProdutoListener p) {

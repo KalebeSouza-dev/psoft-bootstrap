@@ -1,7 +1,11 @@
 import java.util.*;
 
 public class AgenteRecomendacao extends AgentAdapter {
-    private Map<String, List<Produto>> recomendados = new HashMap<>();
+    private Map<String, List<Produto>> recomendados;
+
+    public AgenteRecomendacao() {
+        this.recomendados = new HashMap<>();
+    }
 
     @Override
     public void notificaPromocional(ProdutoEvent e) {
